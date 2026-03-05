@@ -1,48 +1,41 @@
-# D2R 基礎裝備交易指南 (Mobile Webpage)
+# D2R 基礎裝備交易指南（GitHub Pages）
 
-## 目錄
-- `index.html` – 手機友善的入口頁面
-- `style.css` – 深色主題與響應式布局
-- `script.js` – 動態載入 `items.json`、卡片點擊彈窗
-- `items.json` – 從 `d2r_bases_trade_guide_split.md` 轉換的資料檔（已包含示例條目）
-- `d2r_bases_trade_guide_split.md` – 拆分「洞數、無形、ED」欄位的完整交易指南
-- `README.md` – 本說明文件
-- `.gitignore` – 忽略不需要上傳的檔案（如 `node_modules/`）
+這個專案現在可直接部署成靜態網頁，並讀取 `items.json` 顯示交易底材資料。
 
-## 部署到 GitHub Pages
-1. **建立 GitHub Repository**
-   ```bash
-   git init
-   git remote add origin https://github.com/<your‑username>/<repo‑name>.git
-   ```
-2. **將檔案加入版本控制**
-   ```bash
-   git add .
-   git commit -m "Initial commit – D2R mobile trade guide"
-   ```
-3. **推送至 GitHub**
-   ```bash
-   git push -u origin main
-   ```
-4. **啟用 GitHub Pages**
-   - 前往 GitHub repo 設定頁面 → **Pages**。
-   - 在 **Source** 選擇 `main` 分支的根目錄 (`/`)，點擊 **Save**。
-   - 稍待片刻，即可在 `https://<your‑username>.github.io/<repo‑name>/` 看到手機版指南。
+## 專案結構
+- `index.html`：網頁入口
+- `style.css`：畫面樣式
+- `script.js`：載入與篩選 `items.json`
+- `d2r_bases_trade_guide_split.md`：人工維護的資料來源（Markdown 表格）
+- `generate_json.js`：將 Markdown 轉成 `items.json`
+- `items.json`：前端讀取的資料檔
+- `.github/workflows/deploy-pages.yml`：GitHub Pages 自動部署流程
 
-## 若要更新資料
-- 修改 `d2r_bases_trade_guide_split.md` 或直接編輯 `items.json`（建議使用 `node generate_json.js` 重新產生完整 JSON）。
-- 重新提交並推送即可，GitHub Pages 會自動刷新。
+## 更新資料
+```bash
+node generate_json.js
+```
 
 ## 本地測試
 ```bash
-# 只要有一個簡易 HTTP server 即可，例如使用 Python
 python -m http.server 8000
-# 然後在瀏覽器開啟 http://localhost:8000
+# 開啟 http://localhost:8000
 ```
 
-## 其他說明
-- **.gitignore** 已加入 `node_modules/`（若您使用 `npm` 產生 JSON）以及其他暫存檔。
-- 若想使用 npm 管理腳本，可自行在根目錄建立 `package.json`，但此專案僅需靜態檔案即可。
+## 部署到 GitHub Pages
+1. 把專案推到 GitHub 的 `main` 分支。
+2. 到 GitHub 專案設定：`Settings` → `Pages`。
+3. 在 `Build and deployment` 選擇 `Source: GitHub Actions`。
+4. 之後每次 push 到 `main`，`Deploy static site to GitHub Pages` workflow 都會自動部署。
+5. 部署完成後，網址會是：
+   - `https://<你的帳號>.github.io/<repo-name>/`
 
----
-*此檔案與其他資源已全部生成於 `C:\Users\Gem_Hsu.DOMAIN\.gemini\antigravity\brain\f14294db-26be-434e-8bec-d41582240dc7` 目錄下。*
+## Markdown 表格欄位格式
+| 類別 | 底材 | 洞數 | 無形 | ED | 交易備註 |
+|---|---|---|---|---|---|
+| 武器 | 水晶劍 | 4 | 否 | 0 | 靈魂常用底材 |
+
+欄位轉換規則：
+- `洞數`、`ED` 轉為數字
+- `無形` 只有 `是` 會轉成 `true`
+- 去重鍵：`類別 + 底材 + 洞數 + 無形 + ED`

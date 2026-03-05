@@ -1,0 +1,97 @@
+:root {
+  --bg: #0f1220;
+  --panel: #171a2c;
+  --text: #e8ecff;
+  --muted: #acb3d9;
+  --accent: #7aa2ff;
+  --border: #2a2f4a;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, "Noto Sans TC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.header {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: rgba(15, 18, 32, 0.96);
+  backdrop-filter: blur(6px);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.header p {
+  margin: .4rem 0 0;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 160px;
+  gap: .6rem;
+}
+
+input, select {
+  width: 100%;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 10px;
+  padding: .7rem .8rem;
+}
+
+.summary {
+  margin: .9rem 0;
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: .8rem;
+}
+
+.card {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 12px;
+  padding: .8rem;
+}
+
+.card .base {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.meta {
+  margin: .5rem 0;
+  color: var(--accent);
+  font-size: .9rem;
+}
+
+.note {
+  margin: 0;
+  color: var(--muted);
+  font-size: .92rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+  .controls { grid-template-columns: 1fr; }
+}
