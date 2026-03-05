@@ -1,0 +1,74 @@
+[
+  {
+    "category": "武器",
+    "base": "水晶劍",
+    "sockets": 4,
+    "ethereal": false,
+    "ed": 0,
+    "note": "靈魂常用底材（普通版）"
+  },
+  {
+    "category": "武器",
+    "base": "統御權杖",
+    "sockets": 4,
+    "ethereal": false,
+    "ed": 0,
+    "note": "聖騎士戰招底材"
+  },
+  {
+    "category": "武器",
+    "base": "幻化之刃",
+    "sockets": 5,
+    "ethereal": false,
+    "ed": 0,
+    "note": "悔恨常見底材"
+  },
+  {
+    "category": "盔甲",
+    "base": "君主盾",
+    "sockets": 4,
+    "ethereal": false,
+    "ed": 0,
+    "note": "靈魂盾常用底材"
+  },
+  {
+    "category": "盔甲",
+    "base": "法師鎧甲",
+    "sockets": 3,
+    "ethereal": false,
+    "ed": 0,
+    "note": "謎團常見外觀底材"
+  },
+  {
+    "category": "盔甲",
+    "base": "執政官鎧甲",
+    "sockets": 3,
+    "ethereal": false,
+    "ed": 0,
+    "note": "謎團常見高防底材"
+  },
+  {
+    "category": "傭兵",
+    "base": "巨神長柄斧",
+    "sockets": 4,
+    "ethereal": true,
+    "ed": 0,
+    "note": "無形無限/眼光高需求"
+  },
+  {
+    "category": "傭兵",
+    "base": "斬鐮",
+    "sockets": 4,
+    "ethereal": true,
+    "ed": 0,
+    "note": "無形眼光入門底材"
+  },
+  {
+    "category": "頭盔",
+    "base": "惡魔頭骨",
+    "sockets": 2,
+    "ethereal": true,
+    "ed": 0,
+    "note": "傭兵安頭替代底材"
+  }
+]

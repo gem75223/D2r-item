@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>D2R 基礎裝備交易指南</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>D2R 基礎裝備交易指南</h1>
+      <p>資料來源：<code>items.json</code>（可由 Markdown 產生）</p>
+    </header>
+
+    <main class="container">
+      <section class="controls">
+        <input id="search" type="search" placeholder="搜尋底材、類別、備註..." />
+        <select id="categoryFilter">
+          <option value="">全部類別</option>
+        </select>
+      </section>
+
+      <section id="summary" class="summary">載入中...</section>
+      <section id="grid" class="grid"></section>
+    </main>
+
+    <template id="itemTemplate">
+      <article class="card">
+        <h3 class="base"></h3>
+        <div class="meta"></div>
+        <p class="note"></p>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
