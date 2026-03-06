@@ -1,0 +1,17 @@
+{
+  "name": "d2r-item",
+  "version": "1.0.0",
+  "description": "- `index.html` – 手機友善的入口頁面\r - `style.css` – 深色主題與響應式布局\r - `script.js` – 動態載入 `items.json`、卡片點擊彈窗\r - `items.json` – 從 `d2r_bases_trade_guide_split.md` 轉換的資料檔（已包含示例條目）\r - `d2r_bases_trade_guide_split.md` – 拆分「洞數、無形、ED」欄位的完整交易指南\r - `README.md` – 本說明文件\r - `.gitignore` – 忽略不需要上傳的檔案（如 `node_modules/`）",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "node-html-parser": "^7.1.0"
+  }
+}

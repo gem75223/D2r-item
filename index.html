@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D2R 基礎裝備交易指南</title>
+  <meta name="description" content="暗黑破壞神2：獄火重生 (D2R) 符文之語熱門基礎裝備交易指南，包含防具、武器、盾牌等完整交易行情。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header id="site-header">
+    <div style="display:flex; justify-content:center; align-items:center; gap: 1rem; position:relative;">
+      <h1>⚔️ D2R 基礎裝備交易指南</h1>
+      <button id="update-btn" class="update-button" title="從 PTT 抓取最新交易行情">🔄 更新行情</button>
+    </div>
+    <p class="subtitle">符文之語熱門鑲材 · 巴哈姆特 & PTT 行情參考</p>
+    <nav id="main-nav">
+      <button class="tab active" data-category="armor">🛡️ 防具</button>
+      <button class="tab" data-category="weapon">⚔️ 武器</button>
+    </nav>
+  </header>
+
+  <!-- Sub-category filter chips -->
+  <div id="sub-nav"></div>
+
+  <!-- Item grid -->
+  <main id="item-grid"></main>
+
+  <!-- Modal overlay -->
+  <div id="modal" class="modal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="關閉">&times;</button>
+      <div class="modal-body">
+        <div class="modal-img-wrap">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-info">
+          <h2 id="modal-name"></h2>
+          <div id="modal-details" class="modal-details"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trade tips footer -->
+  <footer id="trade-tips">
+    <h2>📈 交易小貼士</h2>
+    <div class="tips-grid">
+      <div class="tip-card">
+        <h3>0洞與打洞公式</h3>
+        <p>許多天價的無形鑲材(如無形銳利之斧)，若0洞掉落，玩家會透過赫拉迪克方塊公式「隨機打洞」。若運氣好出4洞，價格翻十倍；若出1洞或2洞則直接丟棄。</p>
+      </div>
+      <div class="tip-card">
+        <h3>無形君主盾的迷思</h3>
+        <p>無形防具防禦提升50%，但用於精神盾通常是給不被打中的職業。力量只需146，但仍不具備高符文價值，多半作為PG交易。</p>
+      </div>
+      <div class="tip-card">
+        <h3>傭兵頭盔注意</h3>
+        <p>給傭兵用的頭盔(如安達利爾的面貌)通常是暗金裝，只有特定符文之語(如治癒、壁壘)會尋找3洞無形頭盔鑲材(如無形駭骨面罩)，約值烏姆(Um)左右。</p>
+      </div>
+    </div>
+    <p class="footer-note">資料來源：巴哈姆特暗黑板 & PTT DIABLO 板 · 圖片來源：<a href="https://d2r.world/zh-TW/info/item/base"
+        target="_blank" rel="noopener">d2r.world</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵‵
